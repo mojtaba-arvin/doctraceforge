@@ -8,7 +8,7 @@ DocuTraceForge concerns reusable document-intelligence primitives for parsing PD
 
 These are capability categories, not claims of implemented functionality:
 
-- **Document intake:** accept authorized document content and retain its source identity.
+- **Document intake:** accept authorized document content and retain a reference to the originating document.
 - **Text extraction and OCR:** extract readable text from digital and scanned documents.
 - **Layout understanding:** preserve meaningful structure such as headings, sections, reading order, and page regions.
 - **Table extraction:** represent tabular content with enough structure and source context for review.
