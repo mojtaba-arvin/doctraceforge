@@ -1,4 +1,26 @@
-# GitHub Repository Bootstrap
+# DocuTraceForge
+
+Reusable document-intelligence capabilities for parsing PDFs, office files, email, and scans into structured, source-linked content with OCR, layout/table extraction, schemas, and versioned provenance.
+
+DocuTraceForge is a provisional working identity; it is not trademark-cleared and no external identifier is reserved. This repository records a shared capability concept. A standalone package, SDK, or service boundary and its canonical ownership are not established.
+
+## Product overview
+
+The concept focuses on reusable document parsing and extraction primitives. Consuming products own domain interpretation, business rules, and downstream decisions. The capability should preserve source references and extraction provenance and should not duplicate a generic OCR/RAG core.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
